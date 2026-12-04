@@ -5,6 +5,11 @@ import type { AuthResponse } from '~/interfaces/auth.interface';
 const API_URL = useAPI();
 const authStore = useAuthStore();
 
+useSeoMeta({
+    title: "Вход в личный кабинет",
+    description: "Здесь находится вход в личный кабинет пользователя системы голосования"
+})
+
 const email = ref('');
 const password = ref('')
 

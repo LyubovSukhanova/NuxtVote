@@ -2,10 +2,14 @@
 import { useAPI } from '~/composables/useAPI';
 import type { GetPostsResponse, Post } from '~/interfaces/post.interface';
 
-const API_URL = useAPI();
+useSeoMeta({
+    title: "Главная страница",
+    description: 'Лента постов платформы голосования VoteApp: сортировка по дате и рейтингу',
+})
 
+const API_URL = useAPI();
 const route = useRoute();
-const router = useRouter();
+
 
 const selectDateRating = computed(() => {
     return route.query.sort === 'rating' ? 'rating' : 'date';
