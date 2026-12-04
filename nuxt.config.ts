@@ -5,6 +5,15 @@ export default defineNuxtConfig({
             apiurl: "",
         },
     },
+    app: {
+        head: {
+            title: "Платформа голосования VoteApp",
+            titleTemplate: "%s | VoteApp",
+            htmlAttrs: {
+                lang: "ru",
+            },
+        },
+    },
     modules: [
         "@nuxt/eslint",
         "@nuxt/fonts",

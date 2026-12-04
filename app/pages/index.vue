@@ -2,10 +2,13 @@
 import { useAPI } from '~/composables/useAPI';
 import type { GetPostsResponse, Post } from '~/interfaces/post.interface';
 
-const API_URL = useAPI();
+useSeoMeta({
+    title: "Главная страница",
+})
 
+const API_URL = useAPI();
 const route = useRoute();
-const router = useRouter();
+
 
 const selectDateRating = computed(() => {
     return route.query.sort === 'rating' ? 'rating' : 'date';

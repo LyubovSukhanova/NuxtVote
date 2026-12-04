@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Post } from '~/interfaces/post.interface';
-const config = useRuntimeConfig();
-const API_URL = config.public.apiurl;
+
+const API_URL = useAPI();
 
 const route = useRoute();
 const postId = computed(() => {
@@ -12,6 +12,11 @@ const { data } = await useFetch<Post>(API_URL + '/posts/' + postId.value);
 const post = computed(() => {
     return data?.value;
 });
+
+useSeoMeta({
+    title: post.value?.title,
+    description: post.value?.content.slice(0, 100),
+})
 </script>
 
 <template>

@@ -5,6 +5,10 @@ import type { AuthResponse } from '~/interfaces/auth.interface';
 const API_URL = useAPI();
 const authStore = useAuthStore();
 
+useSeoMeta({
+    title: "Личный кабинет",
+})
+
 const email = ref('');
 const password = ref('')
 
