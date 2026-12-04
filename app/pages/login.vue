@@ -6,7 +6,8 @@ const API_URL = useAPI();
 const authStore = useAuthStore();
 
 useSeoMeta({
-    title: "Личный кабинет",
+    title: "Вход в личный кабинет",
+    description: "Здесь находится вход в личный кабинет пользователя системы голосования"
 })
 
 const email = ref('');

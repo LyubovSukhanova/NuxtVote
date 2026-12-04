@@ -18,7 +18,8 @@ const post = computed(() => {
 });
 
 useSeoMeta({
-    title: `Редактирование поста - ${post.value?.id}`,
+    title: `Редактирование поста - ${post.value?.title}`,
+    description: `Здесь можно отредактировать пост - ${post.value?.content}`,
 })
 </script>
 

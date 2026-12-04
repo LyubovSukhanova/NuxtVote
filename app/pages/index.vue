@@ -4,6 +4,7 @@ import type { GetPostsResponse, Post } from '~/interfaces/post.interface';
 
 useSeoMeta({
     title: "Главная страница",
+    description: 'Лента постов платформы голосования VoteApp: сортировка по дате и рейтингу',
 })
 
 const API_URL = useAPI();

@@ -19,6 +19,7 @@ const post = computed(() => {
 
 useSeoMeta({
     title: `Добавление поста - ${post.value?.id}`,
+    description: 'Это страница добавления нового только что созданного поста',
 })
 </script>
 
